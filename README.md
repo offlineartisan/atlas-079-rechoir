@@ -1,10 +1,16 @@
 # atlas-079-rechoir
 
-Pitch-shifting delay that harmonizes repeats against input
+**Singing echoes** · Harmonize repeats with opposing pitch shifts.
+
+![Atlas 079 Singing echoes CLAP editor with Interval, Detune, Regen and Blend controls](docs/screenshot.png)
+
+[More in Delay and echo](https://github.com/offlineartisan/gedk-atlas#delay-and-echo) · [Browse all 150 plugins](https://github.com/offlineartisan/gedk-atlas)
 
 ## Background
 
 Built from [igorski/rechoir](https://github.com/igorski/rechoir) (MIT) as a real-time stereo CLAP plugin (Audio Effect) with an embedded software-rendered Arcade Phosphor UI, ported to pure Rust DSP using [GEDK](https://github.com/offlineartisan/gedk).
+
+Upstream project description — Pitch-shifting delay that harmonizes repeats against input
 
 ## Download (Linux & macOS CLAP)
 
